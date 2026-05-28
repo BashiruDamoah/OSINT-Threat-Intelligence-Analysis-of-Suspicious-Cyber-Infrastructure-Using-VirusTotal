@@ -1,0 +1,2 @@
+# OSINT-Threat-Intelligence-Analysis-of-Suspicious-Cyber-Infrastructure-Using-VirusTotal
+A structured passive threat intelligence investigation analyzing suspicious cyber infrastructure using Open-Source Intelligence (OSINT) techniques. The study leverages VirusTotal to examine domain reputation, DNS records, SSL certificate history, subdomain enumeration, and infrastructure relationship mapping. 
